@@ -1,0 +1,2 @@
+{"lead": {"name": "Priya Sharma", "email": "priya@brightpath.io", "phone": "", "company": "BrightPath Coaching", "intent": "hot", "budget_usd": 2000, "source_msg": "m1"}, "matched_on": "email"}
+{"lead": {"name": "priya@brightpath.io", "email": "priya@brightpath.io", "phone": "", "company": "BrightPath Coaching", "intent": "warm", "budget_usd": 0, "source_msg": "m3"}, "matched_on": "email"}
