@@ -26,3 +26,11 @@ python lead_router.py --inbox sample_inbox.jsonl --crm crm.json
 - `sample_inbox.jsonl` — 8 invented inbound emails (incl. 2 duplicates,
   1 ambiguous, 1 spam-ish)
 - `crm.json` — pre-existing contacts (2 overlap with inbox = dedupe test)
+
+## More demos
+
+- [demo-lead-router](https://github.com/MilanSharma/demo-lead-router) — inbox → CRM lead routing with dedupe + scoring
+- [demo-invoice-extractor](https://github.com/MilanSharma/demo-invoice-extractor) — invoice data extraction with validation
+- [demo-support-chatbot](https://github.com/MilanSharma/demo-support-chatbot) — support chatbot with error recovery + human handoff
+
+Built by Milan Sharma — AI automation, Python, n8n.
